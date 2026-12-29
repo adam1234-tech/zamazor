@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#FFFFFF"/>
+  <rect x="24" y="24" width="552" height="552" rx="16" fill="#F7F8F8" stroke="#EAEDED" stroke-width="2"/>
+  <rect x="210" y="190" width="180" height="160" rx="16" fill="#FFFFFF" stroke="#D5D9D9" stroke-width="2"/>
+  <text x="300" y="278" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#565959" letter-spacing="2">ZAMAZOR</text>
+  <text x="300" y="420" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#888C8C">Image indisponible</text>
+</svg>
